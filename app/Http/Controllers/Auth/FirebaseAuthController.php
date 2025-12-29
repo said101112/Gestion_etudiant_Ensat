@@ -24,6 +24,9 @@ class FirebaseAuthController extends Controller
         }
 
         try {
+            // Allow 60 seconds of value drift for clock skew
+            JWT::$leeway = 60;
+
             // Fetch Google's public keys (cached for 24h)
             $keys = Cache::remember('firebase_google_keys', 86400, function () {
                 return Http::get('https://www.googleapis.com/robot/v1/metadata/x509/securetoken@system.gserviceaccount.com')->json();

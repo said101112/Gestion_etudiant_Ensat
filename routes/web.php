@@ -15,7 +15,10 @@ Route::post('/auth/firebase', [FirebaseAuthController::class, 'signIn'])->name('
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::get('dashboard', function () {
-        return Inertia::render('dashboard');
+        $studentCount = \App\Models\Student::count();
+        return Inertia::render('dashboard', [
+            'studentCount' => $studentCount
+        ]);
     })->name('dashboard');
 
     Route::resource('students', StudentController::class)->middleware('role:admin');
