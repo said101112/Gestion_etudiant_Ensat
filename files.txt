@@ -1,0 +1,15 @@
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\auth
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\dashboard.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\settings
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\welcome.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\auth\confirm-password.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\auth\forgot-password.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\auth\login.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\auth\register.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\auth\reset-password.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\auth\two-factor-challenge.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\auth\verify-email.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\settings\appearance.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\settings\password.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\settings\profile.tsx
+C:\Users\hp\Desktop\Projects\Gestion_etudiant\resources\js\Pages\settings\two-factor.tsx

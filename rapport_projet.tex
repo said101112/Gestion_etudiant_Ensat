@@ -1,0 +1,128 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+
+% Configuration de la page
+\geometry{margin=2.5cm}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Gestion des Étudiants - ENSA Tanger}
+\lhead{Rapport de Projet}
+\rfoot{Page \thepage}
+
+% Couleurs personnalisées
+\definecolor{ensablue}{RGB}{30, 64, 175}
+\definecolor{lightgray}{gray}{0.95}
+
+% Style des titres
+\titleformat{\section}{\color{ensablue}\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\color{ensablue}\normalfont\large\bfseries}{\thesubsection}{1em}{}
+
+% Configuration du code
+\lstset{
+    backgroundcolor=\color{lightgray},
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    rulecolor=\color{ensablue},
+    keywordstyle=\color{ensablue},
+    commentstyle=\color{gray}
+}
+
+\title{
+    \vspace{-2cm}
+    \includegraphics[width=0.4\textwidth]{logo_ensa_placeholder.png}\\[1cm]
+    \textbf{\huge Rapport de Réalisation}\\
+    \large Système de Gestion des Étudiants (ENSA-SMS)\\[0.5cm]
+    \rule{\linewidth}{0.5mm}
+}
+\author{Nichan Said}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+Ce document présente la réalisation technique du système de gestion des étudiants pour l'ENSA Tanger. L'objectif était de concevoir une application moderne, performante et sécurisée utilisant les dernières technologies web pour faciliter l'administration académique.
+
+\section{Environnement Technique}
+L'application repose sur une architecture moderne :
+\begin{itemize}
+    \item \textbf{Backend :} Laravel 12 (PHP 8.2+)
+    \item \textbf{Frontend :} React.js avec Inertia.js (Single Page Application)
+    \item \textbf{Styling :} Tailwind CSS et Shadcn UI
+    \item \textbf{Base de données :} PostgreSQL (Gestion des relations complexes)
+    \item \textbf{Authentification :} Laravel Fortify
+\end{itemize}
+
+\section{Étapes de Réalisation}
+
+\subsection{Configuration Initiale et Design System}
+La première étape a consisté à mettre en place le \textit{Branding} de l'ENSA Tanger. Nous avons défini une palette de couleurs basée sur le bleu institutionnel et optimisé l'expérience utilisateur (UX) pour les écrans haute définition.
+
+\subsection{Gestion de l'Authentification}
+Mise en place d'un système robuste de connexion et d'inscription avec :
+\begin{itemize}
+    \item Validation en temps réel avec Inertia.js.
+    \item Interface centrée et optimisée (sans scroll inutile).
+    \item Gestion sécurisée des sessions.
+\end{itemize}
+
+% PLACEHOLDER: LOGIN SCREENSHOT
+\begin{figure}[h]
+    \centering
+    \fbox{\includegraphics[width=0.8\linewidth]{screenshot_login.png}} % Remplacez par votre image réelle
+    \caption{Interface de Connexion (Login)}
+\end{figure}
+
+% PLACEHOLDER: SIGNUP SCREENSHOT
+\begin{figure}[h]
+    \centering
+    \fbox{\includegraphics[width=0.8\linewidth]{screenshot_signup.png}} % Remplacez par votre image réelle
+    \caption{Interface de Création de Compte (Register)}
+\end{figure}
+
+\subsection{Module Étudiants (CRUD)}
+Le cœur du projet permet la gestion complète des dossiers étudiants :
+\begin{itemize}
+    \item \textbf{Modèles :} Structure de données incluant le Nom, Prénom, Email, Téléphone et Photo.
+    \item \textbf{Code Apogée :} Génération automatique et unique selon le format \texttt{ENSA-AAAA-XXXX}.
+    \item \textbf{Upload de Photos :} Intégration du système de stockage Laravel avec prévisualisation en direct.
+\end{itemize}
+
+\section{Interface Utilisateur (UI)}
+
+\subsection{Tableau de Bord des Étudiants}
+Un tableau moderne regroupant les informations clés, avec des fonctions de recherche instantanée par Nom ou Code Apogée.
+
+% PLACEHOLDER: TABLE SCREENSHOT
+\begin{figure}[h]
+    \centering
+    \fbox{\includegraphics[width=0.9\linewidth]{screenshot_table.png}} % Remplacez par votre image réelle
+    \caption{Liste des Étudiants et Actions}
+\end{figure}
+
+\subsection{Formulaire d'Ajout (Modal)}
+Utilisation des composants \textit{Dialog} de Radix UI pour une insertion fluide sans changement de page.
+
+% PLACEHOLDER: ADD MODAL SCREENSHOT
+\begin{figure}[h]
+    \centering
+    \fbox{\includegraphics[width=0.7\linewidth]{screenshot_add_student.png}} % Remplacez par votre image réelle
+    \caption{Formulaire d'ajout d'un nouvel étudiant}
+\end{figure}
+
+\section{Conclusion}
+Le système ENSA-SMS est désormais fonctionnel, offrant une interface premium et des fonctionnalités robustes pour la gestion académique. Les prochaines évolutions incluront l'exportation PDF des listes d'étudiants et un module de statistiques avancées.
+
+\end{document}
